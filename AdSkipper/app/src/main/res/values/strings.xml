@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AdSkipper</string>
+    <string name="service_description">Watches YouTube Music for a clickable Skip Ad button and clicks it automatically.</string>
+</resources>
